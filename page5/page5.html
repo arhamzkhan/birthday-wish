@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page 6</title>
+    <link rel="stylesheet" href="page6.css">
+</head>
+<body>
+
+    <!-- Stars Layer -->
+    <canvas class="star-layer"></canvas>
+
+    <!-- Fade to black overlay -->
+    <div class="blackout"></div>
+
+    <!-- Hidden fireworks canvas -->
+    <canvas id="fireworks"></canvas>
+
+    <!-- Question Container -->
+    <div id="questionContainer">
+        <div id="secretBox">TAP ME</div>
+
+        <div id="revealedQuestion" class="hidden">
+            <p>Do you still Hate me?</p>
+            <div class="btn-row">
+                <button id="noBtn">No</button>
+                <button id="yesBtn">Yes, IHYSM!</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Message Layer -->
+    <div id="messageLayer" class="hidden">
+        <p id="msgText"></p>
+    </div>
+
+    <!-- Final Home Button -->
+    <button id="homeBtn" class="hidden" onclick="window.location.href='../page1/index.html'">
+        Go back home?
+    </button>
+
+    <script src="page6.js"></script>
+
+ <!-- Invisible auto-play trigger + Songs -->
+<button id="autoPlayTrigger" style="position:absolute;opacity:0;width:1px;height:1px;"></button>
+
+<audio id="song1" preload="auto" style="display:none;">
+  <source src="page6-song1.mp3" type="audio/mpeg">
+</audio>
+<audio id="song2" preload="auto" style="display:none;">
+  <source src="page6-song2.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const song1 = document.getElementById('song1');
+const song2 = document.getElementById('song2');
+song1.volume = 0.25; song2.volume = 0.3;
+
+// AUTO-CLICK invisible button to unlock audio
+document.addEventListener('DOMContentLoaded', () => {
+  document.getElementById('autoPlayTrigger').click();
+  song1.play();
+});
+
+// Song1 starts after unlock
+document.getElementById('autoPlayTrigger').onclick = () => {
+  song1.play().catch(() => {});
+};
+</script>
+
+
+
+
+</body>
+</html>

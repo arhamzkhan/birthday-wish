@@ -1,0 +1,81 @@
+<link rel="stylesheet" href="style.css">
+
+<div class="container">
+  <div class="line"></div>
+
+  <div class="line right">
+    <span>Saturday 26<sup>th</sup> February</span>
+  </div>
+
+  <div class="line"></div>
+
+  <div class="line">
+    <span>Dear Zyaima,</span>
+  </div>
+
+  <div class="line indent">
+    <span>You once told me your birthdays were boring,</span>
+  </div>
+
+  <div class="line">
+    <span>so I decided to make this for you.</span>
+  </div>
+
+  <div class="line indent">
+    <span>Not to do anything big,</span>
+  </div>
+
+  <div class="line">
+    <span>just something small and thoughtful.</span>
+  </div>
+
+  <div class="line indent">
+    <span>I hope it makes you smile,</span>
+  </div>
+
+  <div class="line">
+    <span>even if only for a moment.</span>
+  </div>
+
+  <div class="line indent">
+    <span>Happy Birthday.</span>
+  </div>
+
+  <div class="line">
+    <span>Now you’re officially an adult,</span>
+  </div>
+
+  <div class="line indent">
+    <span>and I hope this year treats you gently.</span>
+  </div>
+
+  <div class="line"></div>
+
+  <div class="line double-indent">
+    <span>— Arham</span>
+  </div>
+</div>
+
+<div class="container">
+  <!-- Your letter code here -->
+</div>
+
+<button class="next-btn" onclick="location.href='../page5/page5.html'">
+  Next Page →
+</button>
+
+<audio id="bgMusic" loop>
+  <source src="page4.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+  const music = document.getElementById("bgMusic");
+  music.volume = 0.3;
+
+  // unlock autoplay on first interaction
+  document.addEventListener("click", () => {
+    music.play();
+  }, { once: true });
+</script>
+
+

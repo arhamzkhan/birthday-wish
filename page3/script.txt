@@ -1,0 +1,36 @@
+<script>
+  const wishText = document.getElementById("wishText");
+  const nextBtn = document.getElementById("nextBtn");
+
+  setTimeout(() => {
+    wishText.style.opacity = "1";
+  }, 1200);
+
+  setTimeout(() => {
+    nextBtn.classList.add("show");
+  }, 3500);
+</script>
+
+<script>
+  const candle = document.querySelector(".velas");
+
+  candle.addEventListener("click", () => {
+    candle.classList.add("blown");
+  });
+</script>
+
+<script src="script.js"></script>
+
+  <audio id="bgMusic" loop>
+  <source src="page2.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+  const music = document.getElementById("bgMusic");
+  music.volume = 0.3;
+
+  // unlock autoplay on first interaction
+  document.addEventListener("click", () => {
+    music.play();
+  }, { once: true });
+</script>

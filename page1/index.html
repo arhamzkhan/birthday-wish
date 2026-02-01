@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>For You 🤍</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="hearts"></div>
+
+  <div class="container">
+    <h1>Hey…</h1>
+    <p>
+      This isn’t just a website.  
+      It’s a small world made with care,  
+      just for you.
+    </p>
+
+    <button onclick="goNext()">Start the surprise →</button>
+  </div>
+
+  <script src="script.js"></script>
+
+  <audio id="bgMusic" loop>
+  <source src="page1.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+  const music = document.getElementById("bgMusic");
+  music.volume = 0.3;
+
+  // unlock autoplay on first interaction
+  document.addEventListener("click", () => {
+    music.play();
+  }, { once: true });
+</script>
+
+
+
+</body>
+</html>
+

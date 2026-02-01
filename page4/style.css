@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Homemade+Apple&display=swap');
+
+body {
+  font-family: 'Homemade Apple';
+  font-size: 2rem;
+  background: beige;
+}
+
+.container {
+  background: white;
+  width: 60ch;
+  margin-top: 2rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 1.5rem;
+  padding-top: 2rem;
+  box-shadow: 5px 5px 10px #aaa;
+}
+
+.line {
+  border-bottom: 1px solid #03a9f4;
+  height: 3rem;
+  position: relative;
+  padding-left: 0.5rem;
+}
+
+.line span {
+  position: absolute;
+  bottom: -24px;
+  color: #5452ad;
+  opacity: 0.9;
+}
+
+.right span {
+  right: 0.5rem;
+}
+
+.indent span {
+  left: 15ch;
+}
+
+.double-indent span {
+  left: 25ch;
+}
+
+* {
+  box-sizing: border-box;
+  border: 0;
+  margin: 0;
+}
+
+.next-btn {
+  display: block;
+  margin: 2rem auto;
+  padding: 0.8rem 1.6rem;
+  font-size: 1.2rem;
+  background: #03a9f4;
+  color: white;
+  border-radius: 12px;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.next-btn:hover {
+  opacity: 0.9;
+}
